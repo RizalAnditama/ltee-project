@@ -67,8 +67,11 @@ reads.round(1)
 Each file has `{python} f"{reads['reads'].min():,}"` reads, so each sample has
 `{python} f"{reads['reads'].min():,}"` read pairs. The mean read length is
 `{python} f"{reads['mean_length'].mean():.0f}"` bases because the reads were
-trimmed before subsampling. @fig-quality shows that base quality stays high
-along the reads.
+trimmed before subsampling. The mean GC content across the sampled reads is
+`{python} f"{reads['gc_percent'].mean():.1f}"`% (ranging from
+`{python} f"{reads['gc_percent'].min():.1f}"`% to
+`{python} f"{reads['gc_percent'].max():.1f}"`% per file). @fig-quality shows that
+base quality stays high along the reads.
 
 ```{python}
 #| label: fig-quality
