@@ -5,7 +5,7 @@ Lenski's Long-Term Evolution Experiment (LTEE), frozen at 5,000, 15,000 and
 50,000 generations. Question: how many mutations accumulated, and is the
 answer robust to the minimum read depth used to filter variant calls?
 
-Built as the example project of the Reproducible and Open Science lessons.
+Built as the example project of the [CBIO7501 Reproducible and Open Science workshop](https://github.com/khan-lab/cbio7501-f26) (Aziz Khan and contributors; code MIT, workshop text CC BY 4.0).
 The analysis steps follow the Data Carpentry lesson *Wrangling
 Genomics* (CC BY 4.0).
 

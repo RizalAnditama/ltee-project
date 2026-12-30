@@ -4,8 +4,8 @@ title: "LTEE variant calling"
 abstract: "Variant calling on three E. coli clones from the Long-Term Evolution Experiment, with a sensitivity analysis of the variant filter."
 type: software
 authors:
-  - given-names: "Ada"
-    family-names: "Lovelace"
+  - given-names: "Rizal"
+    family-names: "Anditama"
     email: "muhammad.anditama@students.yarsi.ac.id"
 repository-code: "https://github.com/RizalAnditama/ltee-project"
 license: MIT
